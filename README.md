@@ -41,7 +41,7 @@ dengan $M$ banyaknya sirkuit yang dievaluasi. Evaluasi dipisah menurut ukuran, $
 Hubungan antara kedalaman $d$ dan skor dianalisis dengan koefisien korelasi Spearman $\rho_s$, yaitu korelasi Pearson antar peringkat, dihitung secara agregat dan terpisah untuk tiap nilai $n$. Pengaruh independen $d$ dinilai dengan korelasi parsial Spearman yang mengendalikan jumlah qubit dan total operasi $\mathbf c=(n,\,n_{\text{op}})$,
 
 $$
-\rho_{dy\cdot\mathbf c}=\operatorname{corr}\!\big(r_d-\hat r_d(\mathbf c),\; r_y-\hat r_y(\mathbf c)\big),
+\rho_{dy\cdot c} = Corr(r_d-\hat{r}_d(c),r_y-\hat{r}_y(c))
 $$
 
 dengan $r_\cdot$ adalah peringkat dan $\hat r_\cdot(\mathbf c)$ prediksi regresi linier peringkat terhadap kovariat. Selanjutnya, *permutation importance* bersyarat menguji apakah $d$ membawa informasi di luar $\mathbf c$: sirkuit uji dikelompokkan ke dalam blok $\mathcal B_{n,m}$ (jumlah qubit sama dan desil total operasi $m$ sama), $d$ diacak hanya di dalam tiap block, dan penurunan $R^2$ dirata ratakan atas $B=20$ pengulangan; gerbang entangling diperlakukan dengan cara yang sama sebagai kontrol positif. Terakhir, eksperimen "bagaimana jika" menggeser kedalaman sebesar $\delta=\pm5$ lapis dengan fitur lain tetap,
